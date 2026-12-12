@@ -6,7 +6,7 @@
 
 - Họ tên: Trịnh Thanh Tùng
 - MSSV (trùng `student.yaml`): `2A202603456`
-- Email: *(điền email của bạn nếu cần)*
+- Email: `26ai.tungtt2@vinuni.edu.vn`
 - Link repository: https://github.com/TgTrh06/K5-Track2-DAY26-TrinhThanhTung-2A202603456-LLMOps-AgentOps-Release-Observability
 - Dataset version (in ra khi chạy `eval`): `ds-c7c59ee0be` (cao điểm: `ds-e792da6525`)
 - Hệ điều hành / Python: Windows / Python 3.12.6
